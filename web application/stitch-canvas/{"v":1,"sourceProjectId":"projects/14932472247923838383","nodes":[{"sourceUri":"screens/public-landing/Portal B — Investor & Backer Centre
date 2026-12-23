@@ -1,0 +1,399 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal B — Investor &amp; Backer Centre | MX13 VentureBridge AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#0B1220',
+        'investment-gold': '#D4AF37',
+        'innovation-cyan': '#35B9CA',
+        'platinum-white': '#F2F5FA',
+        'on-gold': '#0B1220',
+        'on-cyan': '#001F24',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'light-primary': '#0B1220',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE2F6',
+        'light-on-primary-container': '#151B2A',
+        'light-secondary': '#006874',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CFF8FF',
+        'light-on-secondary-container': '#001F24',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFCC',
+        'light-on-tertiary-container': '#241A00',
+        'light-surface': '#F2F5FA',
+        'light-on-surface': '#0B1220',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF1F6',
+        'light-surface-container': '#E2E2E9',
+        'light-surface-variant': '#DFE3E8',
+        'light-on-surface-variant': '#404757',
+        'light-outline': '#707789',
+        'light-outline-variant': '#C0C6DA',
+        'dark-primary': '#DCE2F6',
+        'dark-on-primary': '#151B2A',
+        'dark-primary-container': '#2A3040',
+        'dark-on-primary-container': '#EDF0FF',
+        'dark-secondary': '#5CD7E8',
+        'dark-on-secondary': '#001F24',
+        'dark-secondary-container': '#004F57',
+        'dark-on-secondary-container': '#CFF8FF',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#241A00',
+        'dark-tertiary-container': '#574500',
+        'dark-on-tertiary-container': '#FFEFCC',
+        'dark-surface': '#0B1220',
+        'dark-on-surface': '#F2F5FA',
+        'dark-surface-container-lowest': '#080D18',
+        'dark-surface-container-low': '#151B2A',
+        'dark-surface-container': '#1E2536',
+        'dark-surface-variant': '#2A3040',
+        'dark-on-surface-variant': '#C0C6DA',
+        'dark-outline': '#8A90A3',
+        'dark-outline-variant': '#404757',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Overpass"', 'sans-serif'],
+        'headline': ['"Overpass"', 'sans-serif'],
+        'title': ['"Reddit Sans"', 'sans-serif'],
+        'body': ['"Reddit Sans"', 'sans-serif'],
+        'label': ['"Reddit Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Portal B Left Navigation Rail -->
+  <aside aria-label="Investor &amp; Backer Navigation" class="w-60 shrink-0 bg-midnight-navy text-platinum-white border-r border-dark-outline-variant min-h-[1024px] hidden lg:flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="p-gutter-md flex flex-col gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm px-gutter-xs">
+        <div class="w-8 h-8 rounded-sm bg-investment-gold text-on-gold flex items-center justify-center font-headline text-label-lg font-bold">M13</div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-platinum-white leading-tight">VentureBridge AI</span>
+          <span class="font-mono text-label-sm text-investment-gold leading-tight">PORTAL B · BACKER</span>
+        </div>
+      </div>
+
+      <nav class="flex flex-col gap-gutter-xs">
+        <a href="#discovery" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm bg-dark-surface-container text-platinum-white border-l-2 border-innovation-cyan font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px] text-innovation-cyan" aria-hidden="true">explore</span>
+          <span>Discovery</span>
+        </a>
+        <a href="#watchlist" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bookmark</span>
+          <span>Watchlist</span>
+        </a>
+        <a href="#comparisons" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">compare_arrows</span>
+          <span>Comparisons</span>
+        </a>
+        <a href="#matches" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+          <span>Preference Matches</span>
+        </a>
+        <a href="#pipeline" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_kanban</span>
+          <span>Pipeline</span>
+        </a>
+        <a href="#diligence" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fact_check</span>
+          <span>Due Diligence</span>
+        </a>
+        <a href="#datarooms" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+          <span>Data Rooms</span>
+        </a>
+        <a href="#messages" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+          <span>Messages</span>
+        </a>
+        <a href="#meetings" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+          <span>Meetings</span>
+        </a>
+        <a href="#reports" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">analytics</span>
+          <span>Reports</span>
+        </a>
+        <a href="#org-settings" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+          <span>Organization Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-gutter-md border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+      <span class="font-body text-label-md text-platinum-white">Pacific Ridge Ventures</span>
+      <span class="font-mono text-label-sm text-investment-gold">VERIFIED REP · NOT ENDORSEMENT</span>
+    </div>
+  </aside>
+
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- Top Context Bar -->
+    <header class="h-14 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-headline text-title-md text-light-on-surface">Investor &amp; Backer Centre</span>
+        <span class="px-gutter-sm py-gutter-xs rounded-xs bg-light-tertiary-container text-light-on-tertiary-container font-mono text-label-sm">ORG: PACIFIC RIDGE VENTURES · ROLE: ANALYST</span>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <div class="relative hidden md:flex items-center w-72">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search approved teasers, NDA rooms..." class="w-full pl-9 pr-gutter-md py-1.5 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+        </div>
+        <span class="font-mono text-label-sm text-light-on-surface-variant">NO LIVE WALLET IN MVP</span>
+      </div>
+    </header>
+
+    <main class="p-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Pipeline & Institutional Team Summary Strip -->
+      <section aria-label="Backer pipeline summary" class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface-variant">Watchlist / Interested</span>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">08</p>
+          <span class="font-mono text-label-sm text-light-secondary">APPROVED TEASERS ONLY</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface-variant">Mutual Introductions</span>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">04</p>
+          <span class="font-mono text-label-sm text-light-on-surface-variant">RECIPROCAL CONSENT</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface-variant">Active Diligence</span>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">02</p>
+          <span class="font-mono text-label-sm text-light-tertiary">NDA VAULT GRANTS</span>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface-variant">External Referrals</span>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums">01</p>
+          <span class="font-mono text-label-sm text-light-on-surface-variant">OFF-PLATFORM OUTCOME</span>
+        </article>
+      </section>
+
+      <!-- Filter & Saved Searches Bar -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span class="font-body text-label-md text-light-on-surface-variant">Preferences:</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface">Subtype: VC / Equity</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface">Industry: Cleantech &amp; Hardware</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface">Region: Canada (CA-BC, CA-ON)</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface">Target: $50K–$500K CAD</span>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <button type="button" class="font-body text-label-md text-light-secondary hover:underline">Saved Searches (3)</button>
+          <span class="font-mono text-label-sm text-light-on-surface-variant">SORT: EXPLAINABLE COMPATIBILITY</span>
+        </div>
+      </section>
+
+      <!-- Approved Teasers & Explainable Compatibility -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface">AeroSieve Water Filtration</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-balance">Vancouver, BC · Prototype Tested · Seeking $80,000 CAD</p>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-xs bg-success-container text-on-success-container font-mono text-label-sm tabular-nums shrink-0">92% MATCH</span>
+            </header>
+
+            <p class="font-body text-body-md text-light-on-surface-variant text-balance">
+              Modular membrane cartridge reducing rural well particulates. Public teaser reviewed by MX13 Moderation.
+            </p>
+
+            <!-- Explainable Criteria Breakdown (5 Weighted Criteria + Coverage) -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-sm grid grid-cols-2 sm:grid-cols-3 gap-gutter-xs font-mono text-label-sm tabular-nums">
+              <span class="text-light-on-surface">Industry: 25/25</span>
+              <span class="text-light-on-surface">Funding Range: 25/25</span>
+              <span class="text-light-on-surface">Stage: 18/20</span>
+              <span class="text-light-on-surface">Geography: 15/15</span>
+              <span class="text-light-on-surface">Partner Cap.: 9/15</span>
+              <span class="text-light-secondary">Data Coverage: 92%</span>
+            </div>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface hover:bg-light-surface-container">
+                Save to Watchlist
+              </button>
+              <button type="button" class="px-gutter-sm py-gutter-xs rounded-sm font-body text-label-md text-light-on-surface-variant hover:text-error hover:bg-error-container/40">
+                Decline / Report
+              </button>
+            </div>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-body text-label-md hover:bg-dark-surface-variant">
+              Request Mutual Introduction
+            </button>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface">Kestrel Cold-Chain Sensor</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-balance">Waterloo, ON · Small-Batch Pilot · Seeking $150,000 CAD</p>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-xs bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm tabular-nums shrink-0">84% MATCH</span>
+            </header>
+
+            <p class="font-body text-body-md text-light-on-surface-variant text-balance">
+              Sub-zero logistics telemetry unit with 18-month battery life. Compatibility reflects declared criteria only, not creditworthiness.
+            </p>
+
+            <!-- Explainable Criteria Breakdown (5 Weighted Criteria + Coverage) -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-sm grid grid-cols-2 sm:grid-cols-3 gap-gutter-xs font-mono text-label-sm tabular-nums">
+              <span class="text-light-on-surface">Industry: 25/25</span>
+              <span class="text-light-on-surface">Funding Range: 25/25</span>
+              <span class="text-light-on-surface">Stage: 11/20</span>
+              <span class="text-light-on-surface">Geography: 15/15</span>
+              <span class="text-light-on-surface">Partner Cap.: 8/15</span>
+              <span class="text-light-on-surface-variant">Coverage: 85% (1 unk.)</span>
+            </div>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface hover:bg-light-surface-container">
+                Save to Watchlist
+              </button>
+              <button type="button" class="px-gutter-sm py-gutter-xs rounded-sm font-body text-label-md text-light-on-surface-variant hover:text-error hover:bg-error-container/40">
+                Decline / Report
+              </button>
+            </div>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-body text-label-md hover:bg-dark-surface-variant">
+              Request Mutual Introduction
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Active Diligence & NDA Data Rooms -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Active Diligence &amp; NDA-Gated Data Rooms</h2>
+          <span class="font-mono text-label-sm text-light-on-surface-variant">WATERMARKED · SHORT-TTL SIGNED URLS</span>
+        </div>
+
+        <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">Project</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">Authorized Version</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">NDA &amp; Grant</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">Diligence Checklist</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">Nonbinding Proposal</th>
+                <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr>
+                <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">TundraHeat Recovery Coil</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface-variant">Portfolio v2.1 (Immutable)</td>
+                <td class="px-gutter-md py-gutter-sm"><span class="px-gutter-sm py-0.5 rounded-xs bg-success-container text-on-success-container font-mono text-label-sm tabular-nums">NDA SIGNED · EXP 2027-01-15</span></td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-label-sm text-light-on-surface tabular-nums">8/10 Verified</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <button type="button" class="px-gutter-sm py-0.5 rounded-xs bg-light-tertiary-container text-light-on-tertiary-container font-mono text-label-sm hover:underline">Draft Nonbinding Sheet</button>
+                </td>
+                <td class="px-gutter-md py-gutter-sm text-right">
+                  <button type="button" class="px-gutter-sm py-1 rounded-sm bg-light-secondary text-light-on-secondary font-body text-label-md">Open Watermarked View</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">AeroSieve Water Filtration</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface-variant">Confidential BOM v1.4</td>
+                <td class="px-gutter-md py-gutter-sm"><span class="px-gutter-sm py-0.5 rounded-xs bg-warning-container text-on-warning-container font-mono text-label-sm">AWAITING FOUNDER GRANT</span></td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-label-sm text-light-on-surface-variant tabular-nums">2/10 Pre-NDA</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-label-sm text-light-on-surface-variant">Locked (Pre-NDA)</td>
+                <td class="px-gutter-md py-gutter-sm text-right">
+                  <button type="button" class="px-gutter-sm py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-label-md text-light-on-surface">Review Checklist</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+
+</body></html>
