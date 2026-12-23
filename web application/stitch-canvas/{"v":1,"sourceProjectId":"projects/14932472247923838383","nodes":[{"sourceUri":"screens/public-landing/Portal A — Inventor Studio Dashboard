@@ -1,0 +1,432 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal A — Inventor Studio Dashboard | MX13 VentureBridge AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#0B1220',
+        'investment-gold': '#D4AF37',
+        'innovation-cyan': '#35B9CA',
+        'platinum-white': '#F2F5FA',
+        'on-gold': '#0B1220',
+        'on-cyan': '#001F24',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'light-primary': '#0B1220',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE2F6',
+        'light-on-primary-container': '#151B2A',
+        'light-secondary': '#006874',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CFF8FF',
+        'light-on-secondary-container': '#001F24',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFCC',
+        'light-on-tertiary-container': '#241A00',
+        'light-surface': '#F2F5FA',
+        'light-on-surface': '#0B1220',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF1F6',
+        'light-surface-container': '#E2E2E9',
+        'light-surface-variant': '#DFE3E8',
+        'light-on-surface-variant': '#404757',
+        'light-outline': '#707789',
+        'light-outline-variant': '#C0C6DA',
+        'dark-primary': '#DCE2F6',
+        'dark-on-primary': '#151B2A',
+        'dark-primary-container': '#2A3040',
+        'dark-on-primary-container': '#EDF0FF',
+        'dark-secondary': '#5CD7E8',
+        'dark-on-secondary': '#001F24',
+        'dark-secondary-container': '#004F57',
+        'dark-on-secondary-container': '#CFF8FF',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#241A00',
+        'dark-tertiary-container': '#574500',
+        'dark-on-tertiary-container': '#FFEFCC',
+        'dark-surface': '#0B1220',
+        'dark-on-surface': '#F2F5FA',
+        'dark-surface-container-lowest': '#080D18',
+        'dark-surface-container-low': '#151B2A',
+        'dark-surface-container': '#1E2536',
+        'dark-surface-variant': '#2A3040',
+        'dark-on-surface-variant': '#C0C6DA',
+        'dark-outline': '#8A90A3',
+        'dark-outline-variant': '#404757',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Overpass"', 'sans-serif'],
+        'headline': ['"Overpass"', 'sans-serif'],
+        'title': ['"Reddit Sans"', 'sans-serif'],
+        'body': ['"Reddit Sans"', 'sans-serif'],
+        'label': ['"Reddit Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Portal A Left Navigation Rail (Midnight Navy) -->
+  <aside aria-label="Inventor Studio Navigation" class="w-60 shrink-0 bg-midnight-navy text-platinum-white border-r border-dark-outline-variant min-h-[1024px] hidden lg:flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="p-gutter-md flex flex-col gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm px-gutter-xs">
+        <div class="w-8 h-8 rounded-sm bg-investment-gold text-on-gold flex items-center justify-center font-headline text-label-lg font-bold">M13</div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-platinum-white leading-tight">VentureBridge AI</span>
+          <span class="font-mono text-label-sm text-innovation-cyan leading-tight">PORTAL A · INVENTOR</span>
+        </div>
+      </div>
+
+      <nav class="flex flex-col gap-gutter-xs">
+        <a href="#dashboard" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm bg-dark-surface-container text-platinum-white border-l-2 border-innovation-cyan font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px] text-innovation-cyan" aria-hidden="true">dashboard</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="#inventions" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lightbulb</span>
+          <span>My Inventions</span>
+        </a>
+        <a href="#agents" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">smart_toy</span>
+          <span>AI Agents (A01–A18)</span>
+        </a>
+        <a href="#portfolio" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder_open</span>
+          <span>36-Section Portfolio</span>
+        </a>
+        <a href="#pitch" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">slideshow</span>
+          <span>Pitch Studio</span>
+        </a>
+        <a href="#finance" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_balance_wallet</span>
+          <span>Finance</span>
+        </a>
+        <a href="#funding" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">monetization_on</span>
+          <span>Funding Hub</span>
+        </a>
+        <a href="#investors" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">handshake</span>
+          <span>Investors</span>
+        </a>
+        <a href="#lab" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">science</span>
+          <span>Innovation Lab</span>
+        </a>
+        <a href="#messages" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span>Messages</span>
+          </span>
+          <span class="px-gutter-xs rounded-full bg-innovation-cyan text-on-cyan font-mono text-label-sm tabular-nums">3</span>
+        </a>
+        <a href="#documents" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+          <span>Secure Vault</span>
+        </a>
+        <a href="#calendar" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+          <span>Calendar</span>
+        </a>
+        <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded-sm text-dark-on-surface-variant hover:bg-dark-surface-container-low hover:text-platinum-white font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+      <div class="flex flex-col">
+        <span class="font-body text-label-md text-platinum-white">Daniel Owings</span>
+        <span class="font-mono text-label-sm text-dark-on-surface-variant">CA-BC · Pro Plan</span>
+      </div>
+      <span class="w-2.5 h-2.5 rounded-full bg-innovation-cyan" title="Session verified"></span>
+    </div>
+  </aside>
+
+  <!-- Main Command Shell + Content -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- Top Context Bar -->
+    <header class="h-14 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-headline text-title-md text-light-on-surface">Inventor Studio</span>
+        <span class="px-gutter-sm py-gutter-xs rounded-xs bg-light-primary-container text-light-on-primary-container font-mono text-label-sm">ORG: OWEN LABS INC. · ROLE: FOUNDER</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <div class="relative hidden md:flex items-center w-72">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search 36 sections, vault, or A01–A18..." class="w-full pl-9 pr-gutter-md py-1.5 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+        </div>
+        <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-sm bg-investment-gold text-on-gold font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span>New Private Project</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Workspace Split: Main Content + Docked AI Assistant Panel -->
+    <div class="flex-1 grid grid-cols-1 xl:grid-cols-12">
+      <!-- Main Work Area -->
+      <main class="xl:col-span-8 p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Illustrative Inventor Dashboard KPIs -->
+        <section aria-label="Portfolio summary metrics" class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Active projects</span>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">04</p>
+            <span class="font-mono text-label-sm text-light-secondary">ALL PRIVATE DEFAULT</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Portfolio readiness</span>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">78%</p>
+            <span class="font-mono text-label-sm text-light-on-surface-variant">28/36 CHECKED ITEMS</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Funding target (CAD)</span>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">$250K</p>
+            <span class="font-mono text-label-sm text-light-tertiary">ESTIMATE · NONBINDING</span>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Potential matches</span>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">12</p>
+            <span class="font-mono text-label-sm text-light-secondary">APPROVED TEASER ONLY</span>
+          </article>
+        </section>
+
+        <!-- Active Project Cards -->
+        <section class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Active Invention Workspaces</h2>
+            <span class="font-mono text-label-sm text-light-on-surface-variant">AUTOSAVE NEVER PUBLISHES</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Boreal Grid Micro-Turbine</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Stage 3 · Prototype Rev 2 · 82% Ready</p>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-xs bg-light-primary-container text-light-on-primary-container font-mono text-label-sm">PRIVATE</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                BOM cost rollup updated with 2 supplier quotes. CIPO prior-art search attached; 3 evidence gaps flagged by A17 QA.
+              </p>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">$120,000 CAD</span>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-body text-label-md hover:bg-dark-surface-variant transition-colors duration-state-change">
+                  Open 36-Section Builder
+                </button>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">AeroSieve Water Filtration</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Stage 5 · Portfolio Snapshot v1.4</p>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-xs bg-success-container text-on-success-container font-mono text-label-sm">TEASER APPROVED</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Public teaser approved by moderator. 2 mutual introduction requests pending your explicit vault grant decision.
+              </p>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">$80,000 CAD</span>
+                <button type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+                  Manage Vault Grants
+                </button>
+              </footer>
+            </article>
+          </div>
+        </section>
+
+        <!-- Use of Funds & Evidence Table -->
+        <section class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">AeroSieve — Deterministic Use of Funds (CAD)</h2>
+            <button type="button" class="font-body text-label-md text-light-secondary hover:underline">Export XLSX Workbook</button>
+          </div>
+
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">Category</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant text-right">Amount (CAD)</th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm font-body text-label-md text-light-on-surface-variant">Evidence Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">Design &amp; Engineering</td>
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface text-right tabular-nums">$12,000</td>
+                  <td class="px-gutter-md py-gutter-sm"><span class="px-gutter-sm py-0.5 rounded-xs bg-warning-container text-on-warning-container font-mono text-label-sm">ESTIMATE</span></td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">Prototype &amp; Testing</td>
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface text-right tabular-nums">$15,000</td>
+                  <td class="px-gutter-md py-gutter-sm"><span class="px-gutter-sm py-0.5 rounded-xs bg-warning-container text-on-warning-container font-mono text-label-sm">ESTIMATE</span></td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">Tooling &amp; Initial Run</td>
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface text-right tabular-nums">$30,000</td>
+                  <td class="px-gutter-md py-gutter-sm"><span class="px-gutter-sm py-0.5 rounded-xs bg-error-container text-on-error-container font-mono text-label-sm">SUPPLIER QUOTE NEEDED</span></td>
+                </tr>
+                <tr class="bg-light-surface-container-low font-semibold">
+                  <td class="px-gutter-md py-gutter-sm font-body text-label-lg text-light-on-surface">Total Requested (incl. Launch &amp; Reserve)</td>
+                  <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface text-right tabular-nums">$80,000</td>
+                  <td class="px-gutter-md py-gutter-sm font-mono text-label-sm text-light-secondary">CALCULATED SUM</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <!-- Docked AI Intelligence Assistant Panel -->
+      <aside aria-label="MX13 AI Intelligence Panel" class="xl:col-span-4 bg-light-surface-container-lowest border-l border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">smart_toy</span>
+              <h2 class="font-headline text-headline-sm text-light-on-surface">AI Intelligence</h2>
+            </div>
+            <span class="px-gutter-sm py-0.5 rounded-xs bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm">TEAM MODE ON</span>
+          </div>
+
+          <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">
+            How can I help develop your invention today?
+          </p>
+
+          <!-- Agent Picker Pills -->
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-gutter-sm py-gutter-xs rounded-xs bg-light-primary text-light-on-primary font-mono text-label-sm">A01 Director</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-xs bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm text-light-on-surface">A03 Engineering</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-xs bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm text-light-on-surface">A04 Patent</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-xs bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm text-light-on-surface">A06 Financial</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-xs bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm text-light-on-surface">A17 QA</span>
+          </div>
+
+          <!-- Active Task Output with Approval Gate -->
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-secondary">A17 QUALITY ASSURANCE AI</span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant">COST: $0.04 CAD</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface">
+              Section 18 (Tooling) lists $30,000 CAD without an attached supplier quote. Section 17 (Patent Research) references CIPO search #CA-2026-8841.
+            </p>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <button type="button" class="px-gutter-sm py-1 rounded-sm bg-light-secondary text-light-on-secondary font-body text-label-md hover:opacity-90">
+                Flag Gap in Section 18
+              </button>
+              <button type="button" class="px-gutter-sm py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                Dismiss
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Composer -->
+        <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-on-surface-variant">SCOPED TO: BOREAL GRID MICRO-TURBINE (PRIVATE)</span>
+            <textarea rows="3" placeholder="Ask A01 Director or pick an agent... (Private data stays within approved providers)" class="w-full p-gutter-sm rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:ring-1 focus:ring-light-secondary"></textarea>
+          </label>
+          <div class="flex items-center justify-between">
+            <button type="button" class="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">upload_file</span>
+              <span>Attach Vault File</span>
+            </button>
+            <button type="button" class="px-gutter-md py-1.5 rounded-sm bg-light-primary text-light-on-primary font-body text-label-md hover:bg-dark-surface-variant">
+              Run Agent Task
+            </button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+
+
+</body></html>
