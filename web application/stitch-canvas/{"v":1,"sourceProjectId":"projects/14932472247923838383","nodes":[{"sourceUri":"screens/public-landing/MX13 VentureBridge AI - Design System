@@ -1,0 +1,236 @@
+---
+name: "MX13 VentureBridge AI"
+description: "Institutional-grade, privacy-first design system for MX13 VentureBridge AI's public website and three independent portals."
+---
+
+## Overview
+
+MX13 VentureBridge AI ("Connecting Ideas With Opportunity") is a responsible innovation ecosystem that guides inventors from initial concept to investment readiness and commercialization while keeping invention material private and financial decisions with authorized people. The visual language balances institutional authority with approachable technical clarity: a deep Midnight Navy command shell anchors navigation and high-trust governance surfaces, while crisp Platinum White workspaces, hairline-ruled dossier tables, and deliberate Investment Gold and Innovation Cyan accents surface readiness, evidence provenance, and AI intelligence without visual clutter.
+
+## Colors
+
+The palette preserves the four core MX13 VentureBridge AI brand tokens—**Midnight Navy** (`#0B1220`), **Investment Gold** (`#D4AF37`), **Innovation Cyan** (`#35B9CA`), and **Platinum White** (`#F2F5FA`)—alongside WCAG AA compliant light and dark surface/ink roles and isolated functional status colors.
+
+- **Midnight Navy (`#0B1220`)**: Primary navigation rails, dark theme ground, and high-authority institutional headers.
+- **Investment Gold (`#D4AF37`)**: Brand emblem, selective primary CTAs, and verified milestone or investment-readiness highlights. Paired with dark Midnight Navy ink (`#0B1220`) when used as a button fill.
+- **Innovation Cyan (`#35B9CA`)**: AI agent activity, active navigation indicators, and interactive focus states.
+- **Platinum White (`#F2F5FA`)**: Primary light workspace ground and high-contrast text on Midnight Navy surfaces.
+- **Functional Status**: Error (`#BA1A1A`), Warning (`#B45309`), and Success (`#15803D`) are reserved strictly for verification states, evidence gaps, and system alerts.
+
+```yaml
+colors:
+  midnight-navy: "#0B1220"
+  investment-gold: "#D4AF37"
+  innovation-cyan: "#35B9CA"
+  platinum-white: "#F2F5FA"
+  on-gold: "#0B1220"
+  on-cyan: "#001F24"
+  success: "#15803D"
+  on-success: "#FFFFFF"
+  success-container: "#DCFCE7"
+  on-success-container: "#14532D"
+  warning: "#B45309"
+  on-warning: "#FFFFFF"
+  warning-container: "#FEF3C7"
+  on-warning-container: "#78350F"
+  error: "#BA1A1A"
+  on-error: "#FFFFFF"
+  error-container: "#FFDAD6"
+  on-error-container: "#410002"
+  light:
+    primary: "#0B1220"
+    on-primary: "#FFFFFF"
+    primary-container: "#DCE2F6"
+    on-primary-container: "#151B2A"
+    secondary: "#006874"
+    on-secondary: "#FFFFFF"
+    secondary-container: "#CFF8FF"
+    on-secondary-container: "#001F24"
+    tertiary: "#735C00"
+    on-tertiary: "#FFFFFF"
+    tertiary-container: "#FFEFCC"
+    on-tertiary-container: "#241A00"
+    surface: "#F2F5FA"
+    on-surface: "#0B1220"
+    surface-container-lowest: "#FFFFFF"
+    surface-container-low: "#EEF1F6"
+    surface-container: "#E2E2E9"
+    surface-variant: "#DFE3E8"
+    on-surface-variant: "#404757"
+    outline: "#707789"
+    outline-variant: "#C0C6DA"
+  dark:
+    primary: "#DCE2F6"
+    on-primary: "#151B2A"
+    primary-container: "#2A3040"
+    on-primary-container: "#EDF0FF"
+    secondary: "#5CD7E8"
+    on-secondary: "#001F24"
+    secondary-container: "#004F57"
+    on-secondary-container: "#CFF8FF"
+    tertiary: "#E9C349"
+    on-tertiary: "#241A00"
+    tertiary-container: "#574500"
+    on-tertiary-container: "#FFEFCC"
+    surface: "#0B1220"
+    on-surface: "#F2F5FA"
+    surface-container-lowest: "#080D18"
+    surface-container-low: "#151B2A"
+    surface-container: "#1E2536"
+    surface-variant: "#2A3040"
+    on-surface-variant: "#C0C6DA"
+    outline: "#8A90A3"
+    outline-variant: "#404757"
+```
+
+## Typography
+
+The type system pairs **Overpass** for structured grotesque headlines and KPIs, **Reddit Sans** for clean, legible body copy and dense portal forms, and **Source Code Pro** for timestamps, version hashes, agent IDs (`A01`–`A18`), and tabular financial figures. Every numerical metric, currency figure, and timestamp uses `tabular-nums`.
+
+```yaml
+typography:
+  display-lg:
+    fontFamily: "Overpass"
+    fontSize: 44px
+    fontWeight: 700
+    lineHeight: 50px
+    letterSpacing: -0.5px
+  display-lg-mobile:
+    fontFamily: "Overpass"
+    fontSize: 32px
+    fontWeight: 700
+    lineHeight: 38px
+    letterSpacing: -0.25px
+  headline-lg:
+    fontFamily: "Overpass"
+    fontSize: 32px
+    fontWeight: 700
+    lineHeight: 38px
+    letterSpacing: -0.25px
+  headline-md:
+    fontFamily: "Overpass"
+    fontSize: 24px
+    fontWeight: 600
+    lineHeight: 30px
+    letterSpacing: -0.15px
+  headline-sm:
+    fontFamily: "Overpass"
+    fontSize: 18px
+    fontWeight: 600
+    lineHeight: 24px
+    letterSpacing: 0px
+  title-md:
+    fontFamily: "Reddit Sans"
+    fontSize: 16px
+    fontWeight: 600
+    lineHeight: 22px
+    letterSpacing: 0px
+  body-lg:
+    fontFamily: "Reddit Sans"
+    fontSize: 16px
+    fontWeight: 400
+    lineHeight: 24px
+    letterSpacing: 0px
+  body-md:
+    fontFamily: "Reddit Sans"
+    fontSize: 14px
+    fontWeight: 400
+    lineHeight: 20px
+    letterSpacing: 0px
+  label-lg:
+    fontFamily: "Reddit Sans"
+    fontSize: 14px
+    fontWeight: 600
+    lineHeight: 20px
+    letterSpacing: 0.1px
+  label-md:
+    fontFamily: "Reddit Sans"
+    fontSize: 12px
+    fontWeight: 600
+    lineHeight: 16px
+    letterSpacing: 0.25px
+  label-sm:
+    fontFamily: "Source Code Pro"
+    fontSize: 12px
+    fontWeight: 500
+    lineHeight: 16px
+    letterSpacing: 0.4px
+  mono-md:
+    fontFamily: "Source Code Pro"
+    fontSize: 13px
+    fontWeight: 500
+    lineHeight: 18px
+    letterSpacing: 0px
+```
+
+## Layout & Spacing
+
+Portal views use a persistent **Midnight Navy** command shell (`240px` left navigation rail on desktop, collapsing behind a drawer on mobile/tablet, paired with a `56px` top context bar displaying active portal, organization, role badge, and universal search). The main workspace uses a fluid 12-column grid on a strict `4px` / `8px` spacing scale. Public marketing pages use a `1280px` max-width container with generous vertical rhythm.
+
+```yaml
+spacing:
+  gutter-xs: 4px
+  gutter-sm: 8px
+  gutter-md: 16px
+  gutter-lg: 24px
+  gutter-xl: 32px
+  section: 48px
+  page-margin: 24px
+```
+
+## Elevation & Depth
+
+Hierarchy relies on **tonal surface stepping and crisp 1px hairline borders** (`outline-variant`) rather than heavy drop shadows or glassmorphism. Cards sit on `surface-container-lowest` (`#FFFFFF`) over a `surface` (`#F2F5FA`) ground, separated by `1px` structural borders. Modal overlays and floating action menus use subtle, tight ambient shadows without `backdrop-blur`.
+
+## Shapes
+
+Geometry is crisp and architectural, reinforcing precision and trust. Cards and panels use `8px` (`DEFAULT`), buttons and inputs use `6px` (`sm`), and status badges/pills use `9999px` (`full`) or `4px` (`xs`) for technical dossier tags.
+
+```yaml
+rounded:
+  xs: 4px
+  sm: 6px
+  DEFAULT: 8px
+  md: 12px
+  lg: 16px
+  full: 9999px
+```
+
+## Motion & Micro-interaction
+
+Transitions are crisp, purposeful, and understated. Hover and focus state changes settle in `100ms`, while drawer and panel transitions decelerate cleanly over `200ms`. All motion honors `prefers-reduced-motion` and animates only `transform`, `opacity`, and color.
+
+```yaml
+motion:
+  state-change:
+    duration: 100ms
+    delay: 0ms
+    timingFunction: ease-out
+  surface-enter:
+    duration: 200ms
+    delay: 0ms
+    timingFunction: cubic-bezier(0.2, 0, 0, 1)
+  surface-exit:
+    duration: 150ms
+    delay: 0ms
+    timingFunction: cubic-bezier(0.3, 0, 1, 1)
+```
+
+## Voice & Content Strategy
+
+- **Tone of voice**: Clear, accountable, and direct—never speculative or promotional. Distinguish verified facts, estimates, and AI suggestions explicitly.
+- **Capitalisation**: Sentence case for headings, labels, and navigation; uppercase monospace only for compact agent IDs (`A01`–`A18`), portal codes, and status tags.
+- **Action labels**: Verb-first, outcome-specific labels (`Preview Public Teaser`, `Request Vault Access`, `Run QA Check`, `Export Portfolio PDF`) instead of generic `Submit` or `OK`.
+- **Numbers & provenance**: All currency values specify `CAD`, use `tabular-nums`, and carry evidence status (`Estimate`, `Supplier Quote`, `Verified`).
+
+## Components
+
+Component implementations live as individual HTML sticker sheet files in
+`components/`. Each file contains the canonical, styled HTML components with
+`<!-- COMPONENT: name -->` comment markers. Read each file before use.
+
+- **Badge** → `@components/badge.html` — `badge-numeric`, `badge-dot`
+- **Button** → `@components/button.html` — `button-primary`, `button-icon`, `button-with-icon`
+- **Card** → `@components/card.html` — `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`
+- **Input Field** → `@components/input-field.html` — `input-field-text`, `input-field-icon`
+- **Table** → `@components/table.html` — `table-standard`, `table-interactive`, `table-selectable`
